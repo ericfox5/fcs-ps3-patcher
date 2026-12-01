@@ -1,0 +1,14 @@
+node_modules/
+dist/
+generated/
+# inputs of the build, not source: the patch file, the roster save, keys, reference builds (see README)
+private/
+# never commit game files
+*.elf
+EBOOT.BIN*
+*.BIN
+PARAM.PFD
+PARAM.SFO
+USR-DATA
+HED-DATA
+FCS-PS3-backups/

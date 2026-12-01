@@ -1,0 +1,16 @@
+{
+  "name": "fcs-ps3-patcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FCS mod game patches and 90-man roster for NCAA Football 14 on a real PS3 (HEN or CFW), made from the user's own EBOOT.BIN and save (fan project, not affiliated with EA)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6"
+  }
+}
