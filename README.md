@@ -79,7 +79,8 @@ Delete the patched `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN` and rename `EBOOT
 - The generic opponents' stored rosters inside the game's archives (`qkl_boot.ast`, `qkl_fe2ig.ast`). The FCS mod on
   RPCS3 switches them to the 90-man layout; this patcher does not touch the archives. Without that, generic opponents
   can show the wrong players.
-- Not yet tested on a PS3 in this form. The same kind of signed program and roster save has run on a HEN PS3.
+- Tested on a HEN PS3 (firmware 4.90) in December 2026: the patched program starts and plays, and a roster save
+  changed this way loads. The exe itself has had less testing than the code inside it, so keep your backups.
 
 ## How it works
 
